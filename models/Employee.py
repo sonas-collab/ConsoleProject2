@@ -7,3 +7,5 @@ class Employee:
 
     def count(self):
         return 45
+    def sona(self):
+        print("beware of sona")
