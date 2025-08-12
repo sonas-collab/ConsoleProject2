@@ -4,3 +4,6 @@ class Employee:
 
     def display(self):
         print(f"the name is:",self.name)
+
+    def sona(self):
+        print("Dont sit near sona")
